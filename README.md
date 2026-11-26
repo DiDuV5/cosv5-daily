@@ -1,6 +1,6 @@
 # COSV5 精选索引
 
-**267 套作品 · 106 位 coser · 更新于 2026-11-24**  
+**271 套作品 · 108 位 coser · 更新于 2026-11-25**  
 在线版（可搜索 / 按月份筛选）：[https://diduv5.github.io/cosv5-daily/](https://diduv5.github.io/cosv5-daily/)
 
 纯文字索引，不含媒体文件。点条目直达 Telegram 原帖。
@@ -9,8 +9,12 @@
 
 ---
 
-## 全部条目（267）
+## 全部条目（271）
 
+- [欲望痴女](https://t.me/COSV5_VIP/3680) — 翎梵& 茂木希子 · 80P-1.31GB · 2026-11-25
+- [10月订阅](https://t.me/COSV5_VIP/3670) — 迷之呆梨 · 96P5V-394MB · 2026-11-25
+- [赫本](https://t.me/COSV5_VIP/3660) — 翎梵& 茂木希子 · 74P-1.04GB · 2026-11-25
+- [篝火女巫](https://t.me/COSV5_VIP/3651) — 翎梵& 茂木希子 · 97P-1.92GB · 2026-11-25
 - [暗序](https://t.me/COSV5_VIP/3646) — 翎梵& Aimeili粒粒 · 45P-365MB · 2026-11-24
 - [乌托邦](https://t.me/COSV5_VIP/3637) — 栖和霜& 司喵喵mini · 79P-640MB · 2026-11-23
 - [rurudo 小恶魔](https://t.me/COSV5_VIP/3628) — 降雪跳动 · 51P-0.97GB · 2026-11-23
