@@ -1,6 +1,6 @@
 # COSV5 精选索引
 
-**273 套作品 · 109 位 coser · 更新于 2026-11-26**  
+**277 套作品 · 109 位 coser · 更新于 2026-11-27**  
 在线版（可搜索 / 按月份筛选）：[https://diduv5.github.io/cosv5-daily/](https://diduv5.github.io/cosv5-daily/)
 
 纯文字索引，不含媒体文件。点条目直达 Telegram 原帖。
@@ -9,8 +9,12 @@
 
 ---
 
-## 全部条目（273）
+## 全部条目（277）
 
+- [鸣潮 尤诺](https://t.me/COSV5_VIP/3724) — 兔团子OxO · 31P-1.36GB · 2026-11-27
+- [黑衬衫](https://t.me/COSV5_VIP/3718) — Aimeili粒粒 · 52P-524MB · 2026-11-27
+- [麦麦女郎](https://t.me/COSV5_VIP/3709) — Aimeili粒粒 · 70P-667MB · 2026-11-27
+- [宅女的游戏](https://t.me/COSV5_VIP/3700) — Aimeili粒粒 · 73P-795MB · 2026-11-27
 - [棕色尘埃 达丽安 兔女郎](https://t.me/COSV5_VIP/3695) — 饭堂 · 34P-1.51GB · 2026-11-26
 - [千和之妖](https://t.me/COSV5_VIP/3689) — 翎梵& 娅子 · 69P1V-1.96GB · 2026-11-26
 - [欲望痴女](https://t.me/COSV5_VIP/3680) — 翎梵& 茂木希子 · 80P-1.31GB · 2026-11-25
