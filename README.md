@@ -1,6 +1,6 @@
 # COSV5 精选索引
 
-**301 套作品 · 115 位 coser · 更新于 2026-12-01**  
+**311 套作品 · 117 位 coser · 更新于 2026-12-01**  
 在线版（可搜索 / 按月份筛选）：[https://diduv5.github.io/cosv5-daily/](https://diduv5.github.io/cosv5-daily/)
 
 纯文字索引，不含媒体文件。点条目直达 Telegram 原帖。
@@ -9,8 +9,18 @@
 
 ---
 
-## 全部条目（301）
+## 全部条目（311）
 
+- [FGO 尼禄](https://t.me/COSV5_VIP/3994) — 水野铃音 · 128P-1.19GB · 2026-12-01
+- [NIKKE 玛律恰娜 マルチャーナ](https://t.me/COSV5_VIP/3987) — Hokunaimeko(北乃芽子) · 71P1V-514MB · 2026-12-01
+- [FGO 阿尔托莉雅·潘德拉贡 兔子王](https://t.me/COSV5_VIP/3978) — 洛璃(LoLiSAMA · 100P-1.19GB · 2026-12-01
+- [粉色佳人](https://t.me/COSV5_VIP/3969) — 年年 · 80P-840MB · 2026-12-01
+- [白蕾丝 OL](https://t.me/COSV5_VIP/3964) — 影子喵Ghost · 60P7V-4.06GB · 2026-12-01
+- [明日方舟 洛茜 Endfield](https://t.me/COSV5_VIP/3955) — Reng · 71P5V-687MB · 2026-12-01
+- [蓝·露背裙](https://t.me/COSV5_VIP/3946) — 影子喵Ghost · 90P12V-4.43GB · 2026-12-01
+- [NIKKE 牡丹 百花之王](https://t.me/COSV5_VIP/3941) — 洛璃(LoLiSAMA · 79P-1.49GB · 2026-12-01
+- [异环 安魂曲 Requiem](https://t.me/COSV5_VIP/3932) — Reng · 82P7V-938MB · 2026-12-01
+- [黑色旗袍](https://t.me/COSV5_VIP/3922) — 年年 · 80P-588MB · 2026-12-01
 - [虹光](https://t.me/COSV5_VIP/3913) — 年年 · 61P-766MB · 2026-12-01
 - [鸣潮 达妮娅 Denia](https://t.me/COSV5_VIP/3904) — Reng · 84P4V-850MB · 2026-12-01
 - [绝区零 琉音 Dialyn](https://t.me/COSV5_VIP/3895) — Reng · 93P3V-751MB · 2026-11-30
