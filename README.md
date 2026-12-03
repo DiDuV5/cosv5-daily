@@ -1,6 +1,6 @@
 # COSV5 精选索引
 
-**311 套作品 · 117 位 coser · 更新于 2026-12-01**  
+**320 套作品 · 119 位 coser · 更新于 2026-12-03**  
 在线版（可搜索 / 按月份筛选）：[https://diduv5.github.io/cosv5-daily/](https://diduv5.github.io/cosv5-daily/)
 
 纯文字索引，不含媒体文件。点条目直达 Telegram 原帖。
@@ -9,8 +9,17 @@
 
 ---
 
-## 全部条目（311）
+## 全部条目（320）
 
+- [蔚蓝档案 妃咲 OL](https://t.me/COSV5_VIP/4075) — bangni邦尼 · 87P-2.65GB · 2026-12-03
+- [白兔 小恶魔](https://t.me/COSV5_VIP/4066) — 绿恶魔 · 127P-2.18GB · 2026-12-03
+- [学妹](https://t.me/COSV5_VIP/4048) — 绿恶魔 · 81P-1.87GB · 2026-12-03
+- [碧蓝航线 信浓 相融一梦](https://t.me/COSV5_VIP/4043) — 冥海水母 · 74P-771MB · 2026-12-02
+- [健身房紫发miya](https://t.me/COSV5_VIP/4037) — 蜜瓜冻冻乳 · 48P1V-602MB · 2026-12-02
+- [原神 神里绫华](https://t.me/COSV5_VIP/4027) — bangni邦尼 · 88P-998MB · 2026-12-02
+- [粉红小僵尸](https://t.me/COSV5_VIP/4018) — bangni邦尼 · 85P-1GB · 2026-12-02
+- [不知火舞](https://t.me/COSV5_VIP/4009) — Aimeili粒粒& 翎梵 · 86P-659MB · 2026-12-02
+- [棕色尘埃 杰尼斯 兔女郎](https://t.me/COSV5_VIP/4004) — 饭堂 · 41P-195MB · 2026-12-02
 - [FGO 尼禄](https://t.me/COSV5_VIP/3994) — 水野铃音 · 128P-1.19GB · 2026-12-01
 - [NIKKE 玛律恰娜 マルチャーナ](https://t.me/COSV5_VIP/3987) — Hokunaimeko(北乃芽子) · 71P1V-514MB · 2026-12-01
 - [FGO 阿尔托莉雅·潘德拉贡 兔子王](https://t.me/COSV5_VIP/3978) — 洛璃(LoLiSAMA · 100P-1.19GB · 2026-12-01
