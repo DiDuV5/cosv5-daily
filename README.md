@@ -1,6 +1,6 @@
 # COSV5 精选索引
 
-**331 套作品 · 125 位 coser · 更新于 2026-12-05**  
+**336 套作品 · 127 位 coser · 更新于 2026-12-06**  
 在线版（可搜索 / 按月份筛选）：[https://diduv5.github.io/cosv5-daily/](https://diduv5.github.io/cosv5-daily/)
 
 纯文字索引，不含媒体文件。点条目直达 Telegram 原帖。
@@ -9,8 +9,13 @@
 
 ---
 
-## 全部条目（331）
+## 全部条目（336）
 
+- [凪の《ドキドキ部屋1-浣熊》](https://t.me/COSV5_VIP/4208) — 清水凪 · 65P-416MB · 2026-12-06
+- [碧蓝航线 燕尾兔女郎](https://t.me/COSV5_VIP/4203) — 起床了栀子 · 49P1V-709MB · 2026-12-06
+- [哈利·波特 性转马尔福](https://t.me/COSV5_VIP/4198) — 贝贝琪becky · 56P3V-383MB · 2026-12-06
+- [生徒会长的秘密](https://t.me/COSV5_VIP/4189) — 起床了栀子 · 115P3V-541MB · 2026-12-06
+- [NIKKE 伊莱格 兔女郎](https://t.me/COSV5_VIP/4180) — 奶茶不叮milkypurin · 40P-72MB · 2026-12-06
 - [蔚蓝档案 爱丽丝 护士](https://t.me/COSV5_VIP/4171) — 奶茶不叮milkypurin · 35P-57MB · 2026-12-05
 - [NIKKE 贝伊 体操服](https://t.me/COSV5_VIP/4162) — 呙呙 · 51P-923MB · 2026-12-05
 - [三角洲 麦晓雯](https://t.me/COSV5_VIP/4153) — 羊之甘露 · 53P2V-895MB · 2026-12-05
