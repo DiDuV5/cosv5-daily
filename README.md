@@ -1,6 +1,6 @@
 # COSV5 精选索引
 
-**336 套作品 · 127 位 coser · 更新于 2026-12-06**  
+**338 套作品 · 128 位 coser · 更新于 2026-12-07**  
 在线版（可搜索 / 按月份筛选）：[https://diduv5.github.io/cosv5-daily/](https://diduv5.github.io/cosv5-daily/)
 
 纯文字索引，不含媒体文件。点条目直达 Telegram 原帖。
@@ -9,8 +9,11 @@
 
 ---
 
-## 全部条目（336）
+## 全部条目（338）
 
+- [天女兽& 妖女兽](https://t.me/COSV5_VIP/4231) — 上杉绘黎落 · 71P1V-750MB · 2026-12-07
+- [明日方舟 珊比](https://t.me/COSV5_VIP/4226) — 棉花花ovo · 185P12V-5.31GB · 2026-12-07
+- [明日方舟 阿米娅](https://t.me/COSV5_VIP/4217) — 棉花花ovo · 161P9V-5.04GB · 2026-12-07
 - [凪の《ドキドキ部屋1-浣熊》](https://t.me/COSV5_VIP/4208) — 清水凪 · 65P-416MB · 2026-12-06
 - [碧蓝航线 燕尾兔女郎](https://t.me/COSV5_VIP/4203) — 起床了栀子 · 49P1V-709MB · 2026-12-06
 - [哈利·波特 性转马尔福](https://t.me/COSV5_VIP/4198) — 贝贝琪becky · 56P3V-383MB · 2026-12-06
@@ -274,7 +277,6 @@
 - [蔚蓝档案 志美子](https://t.me/COSV5_VIP/1957?single) — 艾西Aiwest · 26P-593MB · 2026-07-26
 - [会员花絮 居家睡裙](https://t.me/COSV5_VIP/1952?single) — 叫兽 · 23P1V-2.7GB · 2026-07-25
 - [会员花絮 避难所的秘密](https://t.me/COSV5_VIP/1947?single) — 叫兽 · 28P1V-2.98GB · 2026-07-25
-- [🎬 铁手叫兽·会员花絮 (30+套作品)（会员精选）](https://t.me/COSV5_VIP/1929) — 2026-07-25
 - [会员花絮 口罩妹 和服](https://t.me/COSV5_VIP/1929) — 叫兽 · 11P1V-1.37GB · 2026-07-25
 - [会员花絮 蔚蓝档案](https://t.me/COSV5_VIP/1919?single) — 叫兽 · 9P1V-693MB · 2026-07-25
 - [会员花絮 我和牛牛有个约会](https://t.me/COSV5_VIP/1914?single) — 叫兽 · 81P1V-4.4GB · 2026-07-25
