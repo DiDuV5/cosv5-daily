@@ -1,6 +1,6 @@
 # COSV5 精选索引
 
-**338 套作品 · 128 位 coser · 更新于 2026-12-07**  
+**339 套作品 · 128 位 coser · 更新于 2026-12-08**  
 在线版（可搜索 / 按月份筛选）：[https://diduv5.github.io/cosv5-daily/](https://diduv5.github.io/cosv5-daily/)
 
 纯文字索引，不含媒体文件。点条目直达 Telegram 原帖。
@@ -9,8 +9,9 @@
 
 ---
 
-## 全部条目（338）
+## 全部条目（339）
 
+- [FGO 尼禄 花嫁](https://t.me/COSV5_VIP/4236) — 棉花花ovo · 101P11V-4.41GB · 2026-12-08
 - [天女兽& 妖女兽](https://t.me/COSV5_VIP/4231) — 上杉绘黎落 · 71P1V-750MB · 2026-12-07
 - [明日方舟 珊比](https://t.me/COSV5_VIP/4226) — 棉花花ovo · 185P12V-5.31GB · 2026-12-07
 - [明日方舟 阿米娅](https://t.me/COSV5_VIP/4217) — 棉花花ovo · 161P9V-5.04GB · 2026-12-07
