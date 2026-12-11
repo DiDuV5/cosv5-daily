@@ -1,6 +1,6 @@
 # COSV5 精选索引
 
-**341 套作品 · 128 位 coser · 更新于 2026-12-09**  
+**345 套作品 · 129 位 coser · 更新于 2026-12-11**  
 在线版（可搜索 / 按月份筛选）：[https://diduv5.github.io/cosv5-daily/](https://diduv5.github.io/cosv5-daily/)
 
 纯文字索引，不含媒体文件。点条目直达 Telegram 原帖。
@@ -9,8 +9,12 @@
 
 ---
 
-## 全部条目（341）
+## 全部条目（345）
 
+- [NIKKE 婴宁](https://t.me/COSV5_VIP/4283) — 冥海水母 · 70P-527MB · 2026-12-11
+- [碧蓝航线 莫加多尔 护士](https://t.me/COSV5_VIP/4274) — 桥本环爱 · 80P-729MB · 2026-12-10
+- [鸣潮 心月狐](https://t.me/COSV5_VIP/4269) — 星之迟迟 · 126P3V-2.48GB · 2026-12-10
+- [鸣潮 卡提希娅](https://t.me/COSV5_VIP/4264) — 蜜瓜冻冻乳 · 30P-390MB · 2026-12-10
 - [明日方舟 黍 [175P32V8.9GB]](https://t.me/COSV5_VIP/4254) — 白栎Shirly · 2026-12-09
 - [哈利·波特 德拉科妮娅 Malfoid](https://t.me/COSV5_VIP/4245) — 柒柒_Lust77 · 86P-635MB · 2026-12-09
 - [FGO 尼禄 花嫁](https://t.me/COSV5_VIP/4236) — 棉花花ovo · 101P11V-4.41GB · 2026-12-08
