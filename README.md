@@ -1,6 +1,6 @@
 # COSV5 精选索引
 
-**354 套作品 · 133 位 coser · 更新于 2026-12-14**  
+**356 套作品 · 134 位 coser · 更新于 2026-12-15**  
 在线版（可搜索 / 按月份筛选）：[https://diduv5.github.io/cosv5-daily/](https://diduv5.github.io/cosv5-daily/)
 
 纯文字索引，不含媒体文件。点条目直达 Telegram 原帖。
@@ -9,8 +9,10 @@
 
 ---
 
-## 全部条目（354）
+## 全部条目（356）
 
+- [安魂曲 黑白童谣 Lacrimosa： Piano Key Sonatina](https://t.me/COSV5_VIP/4363) — Reng · 70P3V-703MB · 2026-12-15
+- [碧蓝航线 圣路易斯 圣诞节](https://t.me/COSV5_VIP/4354) — 江玖 · 82P-2.51GB · 2026-12-15
 - [女上司 OL](https://t.me/COSV5_VIP/4345) — 清妙 · 140P1V-3.52GB · 2026-12-14
 - [蔚蓝档案 龙华妃咲](https://t.me/COSV5_VIP/4336) — 栗奈 · 115P2V-820MB · 2026-12-14
 - [GTA6 曼迪 Mandy](https://t.me/COSV5_VIP/4331) — 饭堂 · 35P-591MB · 2026-12-14
