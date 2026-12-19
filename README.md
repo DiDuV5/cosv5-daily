@@ -1,6 +1,6 @@
 # COSV5 精选索引
 
-**364 套作品 · 136 位 coser · 更新于 2026-12-18**  
+**369 套作品 · 137 位 coser · 更新于 2026-12-19**  
 在线版（可搜索 / 按月份筛选）：[https://diduv5.github.io/cosv5-daily/](https://diduv5.github.io/cosv5-daily/)
 
 纯文字索引，不含媒体文件。点条目直达 Telegram 原帖。
@@ -9,8 +9,13 @@
 
 ---
 
-## 全部条目（364）
+## 全部条目（369）
 
+- [户外包臀裙](https://t.me/COSV5_VIP/4442) — 开心么么 · 40P3V-342MB · 2026-12-19
+- [白丝厨娘](https://t.me/COSV5_VIP/4437) — 开心么么 · 81P-210MB · 2026-12-19
+- [原神 芭芭拉 泳装](https://t.me/COSV5_VIP/4432) — 洛城雪Yuki · 100P-1.11GB · 2026-12-19
+- [原神 八重神子 让我魅力无限](https://t.me/COSV5_VIP/4427) — 氢氧化钡 · 27P5V-5.29GB · 2026-12-18
+- [芭芭拉 泳装](https://t.me/COSV5_VIP/4422) — 洛城雪Yuki · 12P-94MB · 2026-12-18
 - [鸣潮 心月狐](https://t.me/COSV5_VIP/4413) — 脆糕yaki · 79P4V-4.02GB · 2026-12-18
 - [芭芭拉 圣诞](https://t.me/COSV5_VIP/4408) — 洛城雪Yuki · 52P-581MB · 2026-12-18
 - [黑色代号](https://t.me/COSV5_VIP/4403) — 清水由乃 · 53P1V-2.44GB · 2026-12-17
