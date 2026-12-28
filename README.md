@@ -1,6 +1,6 @@
 # COSV5 精选索引
 
-**396 套作品 · 144 位 coser · 更新于 2026-12-26**  
+**397 套作品 · 144 位 coser · 更新于 2026-12-27**  
 在线版（可搜索 / 按月份筛选）：[https://diduv5.github.io/cosv5-daily/](https://diduv5.github.io/cosv5-daily/)
 
 纯文字索引，不含媒体文件。点条目直达 Telegram 原帖。
@@ -9,8 +9,9 @@
 
 ---
 
-## 全部条目（396）
+## 全部条目（397）
 
+- [海岸孤灯](https://t.me/COSV5_VIP/4602) — 叫兽 · 51P-0.97GB · 2026-12-27
 - [竖纹OL](https://t.me/COSV5_VIP/4597) — 影子喵ghost · 52P7V-2.57GB · 2026-12-26
 - [我推的孩子 星野爱](https://t.me/COSV5_VIP/4592) — 九言 · 72P6V-1.04GB · 2026-12-25
 - [圣诞礼物原皮](https://t.me/COSV5_VIP/4583) — 九言 · 75P4V-1.29GB · 2026-12-25
