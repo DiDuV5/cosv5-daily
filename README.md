@@ -1,6 +1,6 @@
 # COSV5 精选索引
 
-**401 套作品 · 144 位 coser · 更新于 2026-12-29**  
+**404 套作品 · 144 位 coser · 更新于 2026-12-30**  
 在线版（可搜索 / 按月份筛选）：[https://diduv5.github.io/cosv5-daily/](https://diduv5.github.io/cosv5-daily/)
 
 纯文字索引，不含媒体文件。点条目直达 Telegram 原帖。
@@ -9,8 +9,11 @@
 
 ---
 
-## 全部条目（401）
+## 全部条目（404）
 
+- [深夜如厕的惊喜](https://t.me/COSV5_VIP/4643) — 叫兽 · 69P-1.89GB · 2026-12-30
+- [长崎素世 soyo常服](https://t.me/COSV5_VIP/4638) — 白栎Shirly · 88P10V-3.16GB · 2026-12-30
+- [美臀教师](https://t.me/COSV5_VIP/4633) — 叫兽 · 32P1V-2.37GB · 2026-12-30
 - [ドキドキ部屋2](https://t.me/COSV5_VIP/4628) — 清水凪 · 70P-573MB · 2026-12-29
 - [蔚蓝档案 普拉娜](https://t.me/COSV5_VIP/4618) — 白栎Shirly · 168P32V-7GB · 2026-12-29
 - [小猫猫](https://t.me/COSV5_VIP/4613) — 叫兽 · 11P-134MB · 2026-12-28
